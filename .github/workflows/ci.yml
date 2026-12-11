@@ -67,7 +67,7 @@ jobs:
                     ./vendor/bin/yaml-lint translations/ -vvv --parse-tags
 
             -   name: Upload coverage to Codecov
-                uses: codecov/codecov-action@v6
+                uses: codecov/codecov-action@v7
                 with:
                     files: clover.xml
                     fail_ci_if_error: true
